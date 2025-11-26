@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c285vtpfapn23"]
+
+[ext_resource type="PackedScene" uid="uid://dfuptaj1li50f" path="res://Characters/KennCharacter.glb" id="1_oolk3"]
+
+[node name="KennCharacter" groups=["Player"] instance=ExtResource("1_oolk3")]
+
+[node name="Skeleton3D" parent="Armature" index="0"]
+bones/2/rotation = Quaternion(0.999982, -0.00601897, -3.40093e-09, 7.97124e-07)
+bones/3/rotation = Quaternion(0.712557, 0.701614, 5.73074e-07, 5.99872e-07)
+bones/4/rotation = Quaternion(1, 1.80685e-21, -4.37114e-08, 7.96876e-07)
+bones/5/rotation = Quaternion(1, 1.80685e-21, -4.37114e-08, 7.96876e-07)

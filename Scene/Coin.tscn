@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dh08rc754ptul"]
+
+[ext_resource type="PackedScene" uid="uid://bsrtq1h6i7gp4" path="res://Asset/Coin.glb" id="1_2er1j"]
+
+[node name="Coin" instance=ExtResource("1_2er1j")]
+
+[node name="Cylinder" parent="." index="0"]
+transform = Transform3D(-0.0385248, 0.141191, 0.00460659, -1.13307e-07, 0.00051615, -1.26129, -1.26071, -0.00431451, -0.000140654, 0, 0, 0)

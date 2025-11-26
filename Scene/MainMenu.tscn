@@ -1,0 +1,379 @@
+[gd_scene load_steps=24 format=3 uid="uid://ccvg3x26wisos"]
+
+[ext_resource type="Texture2D" uid="uid://bifgub8nxlay7" path="res://Asset/Starting2.png" id="1_c6fb4"]
+[ext_resource type="Script" uid="uid://ch1vl44u0m0g2" path="res://Scripts/MainMenu.gd" id="1_d4yab"]
+[ext_resource type="Texture2D" uid="uid://btc47ei1u5a7x" path="res://Asset/logo.png" id="2_d4yab"]
+[ext_resource type="Texture2D" uid="uid://b8rh16duapn7u" path="res://Asset2/scoreboard.png" id="3_du3yi"]
+[ext_resource type="FontFile" uid="uid://b2hb81pys8766" path="res://Fonts/OpenSans-CondBold.ttf" id="5_du3yi"]
+[ext_resource type="Texture2D" uid="uid://bgr1d5e4vpkmf" path="res://Asset/Coinsssss.png" id="6_55g6a"]
+[ext_resource type="Texture2D" uid="uid://bn8ccsyupcanb" path="res://Asset2/Mainmenue.png" id="6_x2pvq"]
+[ext_resource type="AudioStream" uid="uid://d008nqi20ksgq" path="res://Sounds/MainMenu.mp3" id="7_6nqpc"]
+[ext_resource type="Texture2D" uid="uid://c5i4eunr8nmkx" path="res://Asset2/Placeholder.png" id="7_du3yi"]
+[ext_resource type="Texture2D" uid="uid://hje1cpmc681b" path="res://Asset2/Clock.png" id="7_p3x8m"]
+[ext_resource type="FontFile" uid="uid://x48bd025o4fd" path="res://Fonts/SOULTAN.ttf" id="8_55g6a"]
+[ext_resource type="Texture2D" uid="uid://cfmc3atpeer56" path="res://Asset2/line.png" id="9_vbdn0"]
+[ext_resource type="Script" uid="uid://pdlqw7u2bsip" path="res://Scene/TutorialPrompt.gd" id="13_6m2mr"]
+[ext_resource type="Texture2D" uid="uid://d0sfwjyecnjle" path="res://Tutorial/LabelTuts.png" id="13_mdekt"]
+[ext_resource type="Texture2D" uid="uid://dpgi43i8sg4ld" path="res://Tutorial/Opentuts.png" id="14_6m2mr"]
+[ext_resource type="Texture2D" uid="uid://dxuf5wwcgcvmm" path="res://Tutorial/Opentuts1.png" id="15_jpavt"]
+[ext_resource type="Texture2D" uid="uid://crthl26wffk1b" path="res://Tutorial/Skiptuts.png" id="16_gm1bd"]
+[ext_resource type="Texture2D" uid="uid://biehj8v536lut" path="res://Tutorial/skiptuts1.png" id="17_k4ove"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vbdn0"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x2pvq"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_du3yi"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55g6a"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o3nbu"]
+bg_color = Color(0.788235, 0.0196078, 0.0196078, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_d4yab")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_c6fb4")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect8" type="TextureRect" parent="CanvasLayer"]
+offset_left = 38.0
+offset_top = 154.0
+offset_right = 443.0
+offset_bottom = 396.0
+texture = ExtResource("3_du3yi")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer"]
+offset_left = 18.0
+offset_top = 15.0
+offset_right = 230.0
+offset_bottom = 150.0
+texture = ExtResource("2_d4yab")
+expand_mode = 1
+
+[node name="HighScore" type="Label" parent="CanvasLayer"]
+texture_filter = 1
+offset_left = 100.0
+offset_top = 290.0
+offset_right = 172.0
+offset_bottom = 353.0
+theme_override_fonts/font = ExtResource("5_du3yi")
+theme_override_font_sizes/font_size = 45
+text = "0"
+horizontal_alignment = 1
+
+[node name="HighTime" type="Label" parent="CanvasLayer"]
+offset_left = 290.0
+offset_top = 290.0
+offset_right = 362.0
+offset_bottom = 349.0
+theme_override_fonts/font = ExtResource("5_du3yi")
+theme_override_font_sizes/font_size = 45
+text = "0"
+horizontal_alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer"]
+offset_left = 112.0
+offset_top = 218.0
+offset_right = 165.0
+offset_bottom = 271.0
+texture = ExtResource("6_55g6a")
+expand_mode = 1
+
+[node name="TextureRect10" type="TextureRect" parent="CanvasLayer"]
+offset_left = 301.0
+offset_top = 218.0
+offset_right = 354.0
+offset_bottom = 271.0
+texture = ExtResource("7_p3x8m")
+expand_mode = 1
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer"]
+offset_left = 781.0
+offset_top = 71.0
+offset_right = 1141.0
+offset_bottom = 470.0
+texture = ExtResource("6_x2pvq")
+expand_mode = 1
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer"]
+offset_left = 864.0
+offset_top = 44.0
+offset_right = 1057.0
+offset_bottom = 107.0
+texture = ExtResource("7_du3yi")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/TextureRect5"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 11.0
+offset_right = 185.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 37
+text = "Main Menu"
+
+[node name="TextureRect9" type="TextureRect" parent="CanvasLayer"]
+offset_left = 144.0
+offset_top = 132.0
+offset_right = 337.0
+offset_bottom = 195.0
+texture = ExtResource("7_du3yi")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/TextureRect9"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 11.0
+offset_right = 185.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 37
+text = "High Score"
+
+[node name="TextureRect6" type="TextureRect" parent="CanvasLayer"]
+offset_left = 894.0
+offset_top = 101.0
+offset_right = 914.0
+offset_bottom = 368.0
+texture = ExtResource("9_vbdn0")
+expand_mode = 1
+
+[node name="TextureRect7" type="TextureRect" parent="CanvasLayer"]
+offset_left = 1006.0
+offset_top = 101.0
+offset_right = 1026.0
+offset_bottom = 368.0
+texture = ExtResource("9_vbdn0")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 278.0
+offset_top = -197.0
+offset_right = 505.0
+offset_bottom = 99.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Start" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_vbdn0")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_x2pvq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_du3yi")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_o3nbu")
+text = "Start Game"
+
+[node name="How to Play" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_o3nbu")
+text = "How to Play"
+
+[node name="Reset" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_o3nbu")
+text = "Reset 
+"
+
+[node name="Exit" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_55g6a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_o3nbu")
+text = "Exit
+"
+
+[node name="BGM" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_6nqpc")
+autoplay = true
+
+[node name="TutorialPrompt" type="CanvasLayer" parent="."]
+script = ExtResource("13_6m2mr")
+
+[node name="ColorRect" type="ColorRect" parent="TutorialPrompt"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.913725)
+
+[node name="TextureRect" type="TextureRect" parent="TutorialPrompt"]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -259.0
+offset_top = -148.0
+offset_right = 259.0
+offset_bottom = 148.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("13_mdekt")
+
+[node name="Label" type="Label" parent="TutorialPrompt"]
+offset_left = 356.0
+offset_top = 262.0
+offset_right = 808.0
+offset_bottom = 355.0
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 30
+text = "Did you play the PakManLite 
+Before?
+"
+horizontal_alignment = 1
+
+[node name="Notice" type="TextureRect" parent="TutorialPrompt"]
+offset_left = 475.0
+offset_top = 151.0
+offset_right = 668.0
+offset_bottom = 214.0
+texture = ExtResource("7_du3yi")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="TutorialPrompt/Notice"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 11.0
+offset_right = 172.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_55g6a")
+theme_override_font_sizes/font_size = 37
+text = "Notice"
+horizontal_alignment = 1
+
+[node name="No" type="TextureButton" parent="TutorialPrompt"]
+texture_filter = 1
+offset_left = 404.0
+offset_top = 372.0
+offset_right = 547.0
+offset_bottom = 425.0
+texture_normal = ExtResource("14_6m2mr")
+texture_pressed = ExtResource("15_jpavt")
+texture_hover = ExtResource("15_jpavt")
+texture_focused = ExtResource("15_jpavt")
+
+[node name="Yes" type="TextureButton" parent="TutorialPrompt"]
+texture_filter = 1
+offset_left = 576.0
+offset_top = 372.0
+offset_right = 733.0
+offset_bottom = 425.0
+texture_normal = ExtResource("16_gm1bd")
+texture_pressed = ExtResource("17_k4ove")
+texture_hover = ExtResource("17_k4ove")
+texture_focused = ExtResource("17_k4ove")
+
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/How to Play" to="." method="_on_how_to_play_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/Reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="TutorialPrompt/No" to="TutorialPrompt" method="_on_no_pressed"]
+[connection signal="pressed" from="TutorialPrompt/Yes" to="TutorialPrompt" method="_on_yes_pressed"]

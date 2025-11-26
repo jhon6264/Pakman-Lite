@@ -1,0 +1,303 @@
+[gd_scene load_steps=18 format=3 uid="uid://beo52lmitbgso"]
+
+[ext_resource type="FontFile" uid="uid://drimeclvdmhpi" path="res://Fonts/Pixellari.ttf" id="1_3cf28"]
+[ext_resource type="Script" uid="uid://d0l6g55plmap1" path="res://Scripts/Gameover.gd" id="1_wwxlo"]
+[ext_resource type="Texture2D" uid="uid://c05dsq74l4qwe" path="res://Asset2/GameOver.png" id="2_sp6ne"]
+[ext_resource type="FontFile" uid="uid://x48bd025o4fd" path="res://Fonts/SOULTAN.ttf" id="4_cga12"]
+[ext_resource type="FontFile" uid="uid://b2hb81pys8766" path="res://Fonts/OpenSans-CondBold.ttf" id="5_oddlb"]
+[ext_resource type="Texture2D" uid="uid://bgr1d5e4vpkmf" path="res://Asset/Coinsssss.png" id="6_nxxts"]
+[ext_resource type="Texture2D" uid="uid://hje1cpmc681b" path="res://Asset2/Clock.png" id="7_t4c1x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wbnmu"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muvnr"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rfhqr"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dkpn6"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ifv1q"]
+bg_color = Color(0.788235, 0.0196078, 0.0196078, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i7krs"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2os05"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d500s"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wy8do"]
+bg_color = Color(0.65098, 0.0313726, 0.0313726, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3vlwv"]
+bg_color = Color(0.788235, 0.0196078, 0.0196078, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.403922)
+shadow_size = 1
+shadow_offset = Vector2(0, 5)
+
+[node name="Node2D" type="CanvasLayer" groups=["GameOver"]]
+process_mode = 1
+script = ExtResource("1_wwxlo")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.635294)
+
+[node name="ColorRect" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 93.0
+offset_top = 63.0
+offset_right = -81.0
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_sp6ne")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Control"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -305.0
+offset_top = -203.0
+offset_right = 305.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.75339, 2.38247e-06, 5.77569e-07, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_3cf28")
+theme_override_font_sizes/font_size = 119
+text = "Game Over!
+"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -194.0
+offset_top = 60.0
+offset_right = 194.0
+offset_bottom = 212.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="objRestart" type="Button" parent="Control/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("4_cga12")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/focus = SubResource("StyleBoxFlat_wbnmu")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_muvnr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rfhqr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dkpn6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ifv1q")
+text = "Restart"
+
+[node name="objMainMenu" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("4_cga12")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/focus = SubResource("StyleBoxFlat_i7krs")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_2os05")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d500s")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wy8do")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3vlwv")
+text = "Back to Main Menu
+"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control"]
+layout_mode = 0
+offset_left = 395.0
+offset_top = 238.0
+offset_right = 910.0
+offset_bottom = 360.0
+theme_override_constants/separation = 41
+
+[node name="ScoreLabel" type="Label" parent="Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_oddlb")
+theme_override_font_sizes/font_size = 40
+text = "23"
+
+[node name="TimeLabel" type="Label" parent="Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_oddlb")
+theme_override_font_sizes/font_size = 40
+text = "212"
+
+[node name="Coin" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 323.0
+offset_top = 271.0
+offset_right = 387.0
+offset_bottom = 335.0
+texture = ExtResource("6_nxxts")
+
+[node name="Clock" type="TextureRect" parent="Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 589.0
+offset_top = 271.0
+offset_right = 653.0
+offset_bottom = 335.0
+texture = ExtResource("7_t4c1x")
+expand_mode = 1
+
+[connection signal="pressed" from="Control/VBoxContainer/objRestart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/objMainMenu" to="." method="_on_main_menu_pressed"]

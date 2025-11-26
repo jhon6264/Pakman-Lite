@@ -1,0 +1,35 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://vkuvt0vl5r7v"
+path="res://.godot/imported/Pixel Sans Serif.ttf-c64b3c9ce5ef7f22bfc781d81a8fb7ad.fontdata"
+
+[deps]
+
+source_file="res://Fonts/Pixel Sans Serif.ttf"
+dest_files=["res://.godot/imported/Pixel Sans Serif.ttf-c64b3c9ce5ef7f22bfc781d81a8fb7ad.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=false
+disable_embedded_bitmaps=true
+multichannel_signed_distance_field=false
+msdf_pixel_range=8
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=false
+hinting=1
+subpixel_positioning=4
+keep_rounding_remainders=true
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}

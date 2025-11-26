@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cywt4odxkhrdr"]
+
+[ext_resource type="PackedScene" uid="uid://ce075yjrbntl1" path="res://Enemy/BaseEnemy.tscn" id="1_7jbfd"]
+[ext_resource type="Script" uid="uid://fwbrb63628y1" path="res://EnemyChilds/JhyzieChild.gd" id="2_0tg48"]
+
+[node name="CharacterBody3d" instance=ExtResource("1_7jbfd")]
+collision_layer = 16
+collision_mask = 47
+script = ExtResource("2_0tg48")
+
+[node name="PotestasEnemy" parent="." index="0"]
+visible = false
+
+[node name="ConstantinoEnemy" parent="." index="1"]
+visible = false
+
+[node name="ArellanoEnemy" parent="." index="3"]
+visible = false

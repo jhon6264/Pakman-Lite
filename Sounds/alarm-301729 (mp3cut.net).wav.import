@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d2fc4nrp700td"
+path="res://.godot/imported/alarm-301729 (mp3cut.net).wav-4d104869c8baf7f17a15401a2e5d83bd.sample"
+
+[deps]
+
+source_file="res://Sounds/alarm-301729 (mp3cut.net).wav"
+dest_files=["res://.godot/imported/alarm-301729 (mp3cut.net).wav-4d104869c8baf7f17a15401a2e5d83bd.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://bbmau2sv0k1wc"]
+
+[ext_resource type="PackedScene" uid="uid://dh08rc754ptul" path="res://Scene/Coin.tscn" id="1_0effk"]
+[ext_resource type="Script" uid="uid://d0gf2jyct1iui" path="res://Scene/BaseCollectable.gd" id="1_i8o3b"]
+[ext_resource type="PackedScene" uid="uid://2pvg658tll" path="res://Scene/Potion.tscn" id="2_i8o3b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lqlbi"]
+size = Vector3(1.48584, 2.70605, 2.05347)
+
+[node name="Node3D" type="Area3D"]
+script = ExtResource("1_i8o3b")
+
+[node name="Coin" parent="." instance=ExtResource("1_0effk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78332, 0)
+
+[node name="Potion" parent="." instance=ExtResource("2_i8o3b")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0227051, 1.73307, -0.0799561)
+shape = SubResource("BoxShape3D_lqlbi")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

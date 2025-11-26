@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://gggxhsmtkmsm"]
+
+[ext_resource type="PackedScene" uid="uid://bbmau2sv0k1wc" path="res://Scene/BaseCollectable.tscn" id="1_4pats"]
+[ext_resource type="Script" uid="uid://c1xw2hoox5vg0" path="res://Scene/GoldCoin.gd" id="2_pd2g7"]
+
+[node name="Node3D" groups=["GoldCoin"] instance=ExtResource("1_4pats")]
+script = ExtResource("2_pd2g7")
+
+[node name="Potion" parent="." index="1"]
+visible = false
+
+[node name="CollisionShape3D" parent="." index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0227051, 1.73307, -0.0108635)

@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://byp6kgys38ywi"]
+
+[ext_resource type="PackedScene" uid="uid://ce075yjrbntl1" path="res://Enemy/BaseEnemy.tscn" id="1_75ynu"]
+[ext_resource type="Script" uid="uid://d387sujqk2xnt" path="res://EnemyChilds/PotestasChild.gd" id="2_pcxej"]
+
+[node name="CharacterBody3d" instance=ExtResource("1_75ynu")]
+script = ExtResource("2_pcxej")
+iHealth = null
+fMoveSpeed = null
+fPatrolRadius = null
+fPatrolWaitTime = null
+
+[node name="ConstantinoEnemy" parent="." index="1"]
+visible = false
+
+[node name="JhyieEnemy" parent="." index="2"]
+visible = false
+
+[node name="ArellanoEnemy" parent="." index="3"]
+visible = false

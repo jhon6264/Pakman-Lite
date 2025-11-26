@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://ciadno0dswg8x"]
+
+[ext_resource type="PackedScene" uid="uid://ce075yjrbntl1" path="res://Enemy/BaseEnemy.tscn" id="1_uhftk"]
+[ext_resource type="Script" uid="uid://dil60gqgf7uen" path="res://EnemyChilds/ArellanoChild.gd" id="2_aocu8"]
+
+[node name="CharacterBody3d" instance=ExtResource("1_uhftk")]
+collision_layer = 32
+collision_mask = 31
+script = ExtResource("2_aocu8")
+
+[node name="PotestasEnemy" parent="." index="0"]
+visible = false
+
+[node name="ConstantinoEnemy" parent="." index="1"]
+visible = false
+
+[node name="JhyieEnemy" parent="." index="2"]
+visible = false
+
+[node name="BallSound" parent="." index="7"]
+unit_size = 4.0

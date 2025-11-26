@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://hn0ukj7a51v"]
+
+[ext_resource type="PackedScene" uid="uid://b2fib5h4shpjo" path="res://Enemies/PotestasEnemy.glb" id="1_203vk"]
+
+[node name="PotestasEnemy" instance=ExtResource("1_203vk")]
+
+[node name="EnemyPotestas" parent="." index="0"]
+transform = Transform3D(2.66041, 0, 0, 0, 2.66041, 0, 0, 0, 2.66041, 0, 2.22099, 0.221107)

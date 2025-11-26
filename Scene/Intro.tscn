@@ -1,0 +1,125 @@
+[gd_scene load_steps=12 format=3 uid="uid://ck4vuy8qriiph"]
+
+[ext_resource type="Script" uid="uid://jn2pw8i8e33i" path="res://Scripts/Intro.gd" id="1_60ts5"]
+[ext_resource type="Texture2D" uid="uid://btc47ei1u5a7x" path="res://Asset/logo.png" id="1_we6c8"]
+[ext_resource type="FontFile" uid="uid://ciny7vg8urh02" path="res://Fonts/PixCon.ttf" id="2_60ts5"]
+[ext_resource type="FontFile" uid="uid://drimeclvdmhpi" path="res://Fonts/Pixellari.ttf" id="4_m1ph0"]
+[ext_resource type="AudioStream" uid="uid://43spq3jjssnc" path="res://Sounds/Intro.mp3" id="5_lebhk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m1ph0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lebhk"]
+bg_color = Color(0.103744, 0.103744, 0.103743, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xi1yc"]
+bg_color = Color(0.968627, 0, 0.192157, 1)
+
+[sub_resource type="Animation" id="Animation_32hpk"]
+resource_name = "FadeInLogo"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Logo:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.733333, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_fbxrh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Logo:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kfd07"]
+_data = {
+&"FadeInLogo": SubResource("Animation_32hpk"),
+&"RESET": SubResource("Animation_fbxrh")
+}
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_60ts5")
+
+[node name="Panel" type="Panel" parent="."]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_m1ph0")
+
+[node name="Logo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_we6c8")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -452.5
+offset_top = 256.0
+offset_right = 452.5
+offset_bottom = 283.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_60ts5")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/background = SubResource("StyleBoxFlat_lebhk")
+theme_override_styles/fill = SubResource("StyleBoxFlat_xi1yc")
+value = 43.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_kfd07")
+}
+
+[node name="LoadingText" type="Label" parent="."]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 617.0
+offset_right = 1049.0
+offset_bottom = 643.0
+theme_override_fonts/font = ExtResource("4_m1ph0")
+theme_override_font_sizes/font_size = 25
+text = "Loading..."
+
+[node name="IntroSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_lebhk")
+volume_db = 20.0

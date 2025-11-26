@@ -1,0 +1,125 @@
+[gd_scene load_steps=9 format=3 uid="uid://bq1x6jfymnfu4"]
+
+[ext_resource type="Texture2D" uid="uid://cj5ejn08j2dxa" path="res://Asset/Starting.png" id="1_b2nl8"]
+[ext_resource type="Script" uid="uid://ddu04wau2x0ld" path="res://Scripts/LoadingScreen.gd" id="1_hmw7x"]
+[ext_resource type="FontFile" uid="uid://ciny7vg8urh02" path="res://Fonts/PixCon.ttf" id="2_lvt01"]
+[ext_resource type="FontFile" uid="uid://bah2e1omfqj2q" path="res://Fonts/False Nine - TTF.ttf" id="3_hmw7x"]
+[ext_resource type="FontFile" uid="uid://drimeclvdmhpi" path="res://Fonts/Pixellari.ttf" id="3_r5pw3"]
+[ext_resource type="Texture2D" uid="uid://btc47ei1u5a7x" path="res://Asset/logo.png" id="4_r5pw3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aiayv"]
+bg_color = Color(0.103744, 0.103744, 0.103743, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kurs4"]
+bg_color = Color(0.968627, 0, 0.192157, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hmw7x")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_b2nl8")
+
+[node name="Tips" type="Label" parent="."]
+layout_mode = 2
+offset_left = 121.0
+offset_top = 526.0
+offset_right = 1047.0
+offset_bottom = 560.0
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("3_r5pw3")
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 2
+offset_left = 121.0
+offset_top = 570.0
+offset_right = 1047.0
+offset_bottom = 598.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_lvt01")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/background = SubResource("StyleBoxFlat_aiayv")
+theme_override_styles/fill = SubResource("StyleBoxFlat_kurs4")
+value = 43.0
+
+[node name="LoadingText" type="Label" parent="."]
+layout_mode = 2
+offset_left = 121.0
+offset_top = 608.0
+offset_right = 1047.0
+offset_bottom = 631.0
+theme_override_fonts/font = ExtResource("3_r5pw3")
+theme_override_font_sizes/font_size = 25
+text = "Loading..."
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 911.0
+offset_top = 270.0
+offset_right = 1001.0
+offset_bottom = 332.0
+theme_override_fonts/font = ExtResource("3_hmw7x")
+theme_override_font_sizes/font_size = 20
+text = "Takbo Boi"
+
+[node name="Label5" type="Label" parent="."]
+layout_mode = 0
+offset_left = 968.0
+offset_top = 521.0
+offset_right = 1058.0
+offset_bottom = 583.0
+theme_override_fonts/font = ExtResource("3_hmw7x")
+theme_override_font_sizes/font_size = 20
+text = "Asa mn ka"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 786.0
+offset_top = 344.0
+offset_right = 876.0
+offset_bottom = 438.0
+theme_override_fonts/font = ExtResource("3_hmw7x")
+theme_override_font_sizes/font_size = 25
+text = "Runnnn"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 319.0
+offset_right = 530.0
+offset_bottom = 413.0
+theme_override_fonts/font = ExtResource("3_hmw7x")
+theme_override_font_sizes/font_size = 30
+text = "Rawrrr"
+
+[node name="Label4" type="Label" parent="."]
+layout_mode = 0
+offset_left = 625.0
+offset_top = 127.0
+offset_right = 728.0
+offset_bottom = 221.0
+theme_override_fonts/font = ExtResource("3_hmw7x")
+theme_override_font_sizes/font_size = 30
+text = "Ahhhh!!"
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 15.0
+offset_right = 230.0
+offset_bottom = 150.0
+texture = ExtResource("4_r5pw3")
+expand_mode = 1

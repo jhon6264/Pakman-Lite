@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1dkeul2pvtr"]
+
+[ext_resource type="Texture2D" uid="uid://d3y1csdubv40g" path="res://Asset/about Game.png" id="1_ae4e7"]
+[ext_resource type="Script" uid="uid://caohw6qxom6l5" path="res://Scripts/AboutTheGame.gd" id="1_bvibd"]
+[ext_resource type="Texture2D" uid="uid://ere3xabnsmi4" path="res://Asset/left (1).png" id="2_bvibd"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bvibd")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ae4e7")
+expand_mode = 1
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 8.0
+offset_right = 87.0
+offset_bottom = 80.0
+icon = ExtResource("2_bvibd")
+flat = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

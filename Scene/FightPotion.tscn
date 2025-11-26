@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdr6f7ufkf2y6"]
+
+[ext_resource type="PackedScene" uid="uid://bbmau2sv0k1wc" path="res://Scene/BaseCollectable.tscn" id="1_jtix0"]
+[ext_resource type="Script" uid="uid://cnt1ord7veooy" path="res://Scene/FightPotion.gd" id="2_6sgha"]
+
+[node name="Node3D" instance=ExtResource("1_jtix0")]
+script = ExtResource("2_6sgha")
+
+[node name="Coin" parent="." index="0"]
+visible = false
+
+[node name="Potion" parent="." index="1"]
+transform = Transform3D(1.7, 0, 0, 0, 1.7, 0, 0, 0, 1.7, 0, 0, 0)

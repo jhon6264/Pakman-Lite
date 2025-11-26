@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyp0fl7j1ijbe"]
+
+[ext_resource type="PackedScene" uid="uid://8hudwqntjsr8" path="res://Enemies/ArellanoEnemy.glb" id="1_8kpmu"]
+
+[node name="ArellanoEnemy" instance=ExtResource("1_8kpmu")]

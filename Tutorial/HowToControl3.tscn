@@ -1,0 +1,80 @@
+[gd_scene load_steps=11 format=3 uid="uid://bc7y6t8ddg41g"]
+
+[ext_resource type="Texture2D" uid="uid://vwokvjwscfnb" path="res://Tutorial/cointuts.png" id="1_0lrni"]
+[ext_resource type="Script" uid="uid://hyhixcf2wvxa" path="res://Tutorial/HowToControl.gd" id="1_dgnq6"]
+[ext_resource type="Texture2D" uid="uid://dp6jllg0dko4x" path="res://Tutorial/num1.png" id="2_dgnq6"]
+[ext_resource type="Texture2D" uid="uid://dt7vkw3q40pea" path="res://Tutorial/num01.png" id="3_spbo2"]
+[ext_resource type="Texture2D" uid="uid://bbhaphu6hb3ca" path="res://Tutorial/num2.png" id="4_bgjrv"]
+[ext_resource type="Texture2D" uid="uid://b6uncvwjlbi48" path="res://Tutorial/num02.png" id="5_ebub8"]
+[ext_resource type="Texture2D" uid="uid://dv4rqxr5lj4ji" path="res://Tutorial/num3.png" id="6_55lic"]
+[ext_resource type="Texture2D" uid="uid://c1wgjo0r4he6a" path="res://Tutorial/num03.png" id="7_4dr4m"]
+[ext_resource type="Texture2D" uid="uid://bfsum3ksrvq48" path="res://Tutorial/num4.png" id="8_gxafw"]
+[ext_resource type="Texture2D" uid="uid://lj5ulpkndfcd" path="res://Tutorial/num04.png" id="9_22ptw"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dgnq6")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0lrni")
+
+[node name="Page1" type="TextureButton" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 419.0
+offset_top = 534.0
+offset_right = 483.0
+offset_bottom = 598.0
+texture_normal = ExtResource("2_dgnq6")
+texture_pressed = ExtResource("3_spbo2")
+texture_hover = ExtResource("3_spbo2")
+texture_focused = ExtResource("3_spbo2")
+
+[node name="Page2" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 497.0
+offset_top = 534.0
+offset_right = 561.0
+offset_bottom = 598.0
+texture_normal = ExtResource("4_bgjrv")
+texture_pressed = ExtResource("5_ebub8")
+texture_hover = ExtResource("5_ebub8")
+texture_focused = ExtResource("5_ebub8")
+
+[node name="Page3" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 574.0
+offset_top = 534.0
+offset_right = 638.0
+offset_bottom = 598.0
+texture_normal = ExtResource("6_55lic")
+texture_pressed = ExtResource("7_4dr4m")
+texture_hover = ExtResource("7_4dr4m")
+texture_focused = ExtResource("7_4dr4m")
+
+[node name="Page4" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 649.0
+offset_top = 534.0
+offset_right = 713.0
+offset_bottom = 598.0
+texture_normal = ExtResource("8_gxafw")
+texture_pressed = ExtResource("9_22ptw")
+texture_hover = ExtResource("9_22ptw")
+texture_focused = ExtResource("9_22ptw")
+
+[connection signal="pressed" from="Page1" to="." method="_on_page_1_pressed"]
+[connection signal="pressed" from="Page2" to="." method="_on_page_2_pressed"]
+[connection signal="pressed" from="Page3" to="." method="_on_page_3_pressed"]
+[connection signal="pressed" from="Page4" to="." method="_on_page_4_pressed"]
